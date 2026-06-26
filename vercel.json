@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://sushipass.sushiro.com.hk/api/$1" }
+  ]
+}
